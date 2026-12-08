@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "SacMaiDih-KTTk.aternos.me:27437",
-    "port": 27437,
+    "ip": "ConCakThonlon.aternos.me",
+    "port": 18499,
     "version": "",
     "try-creative": false
   },
@@ -69,8 +69,8 @@
     "auto-eat": true
   },
   "beds": {
-    "pick-up-day": false,
-    "place-night": false
+    "pick-up-day": true,
+    "place-night": true
   },
   "discord": {
     "enabled": false,
